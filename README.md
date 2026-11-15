@@ -12,29 +12,13 @@ I explore data, build useful tools, and follow the questions that interest me.
 
 ---
 
-I work in commercial analytics at Sage, building reporting in SQL, Power BI and DAX. Most of that job is deciding what a measure means before anyone sees a visual.
+I work in commercial analytics at Sage, using SQL, Power BI and DAX to prepare data, develop reporting and communicate findings. I care about defining measures clearly and checking the numbers behind the visual.
 
-The projects here are personal and academic, on public data. They share one habit: when a result looks good, I look for the reason it might be wrong.
+My personal and academic projects explore football analytics, experimentation and machine learning. I compare approaches, question assumptions and explain the limitations alongside the findings.
 
-## Projects
+Professional reports, data, models and internal business details remain private.
 
-### [Should the new landing page go live?](https://tola-adelase.github.io/ab-testing-case-study.html)
-
-**No.** Across 290,584 users the new page converted at 11.88% against 12.04% for the old one, with a one-sided p-value of 0.905 for an uplift. I also flag what the test cannot show: dropping 3,893 mismatched assignment records could bias the comparison.
-
-`Python` `hypothesis testing` `logistic regression` · [code](https://github.com/Tola-adelase/Analyze_ab_test_results-showcase-udacityproject)
-
-### [What explains a player's FIFA valuation?](https://tola-adelase.github.io/football-case-study.html)
-
-**Mostly other money.** In 8,480 scraped player records, release clause correlates with value at r = 0.97, well ahead of overall rating at 0.64. My MSc notebook reported high R² scores; reviewing it later, I found overlapping test and validation sets, so the case study explains why I no longer quote them.
-
-`Python` `web scraping` `regression` `model evaluation` · [code](https://github.com/Tola-adelase/predicting-market-value-of-football-players-using-machine-learning-algorithm)
-
-### [Finding themes in article titles](https://tola-adelase.github.io/topic-modelling-case-study.html)
-
-**The best score was not the best model.** On 8,000 Medium titles, HDP scored 0.74 on coherence against 0.51 for LDA and 0.42 for LSA. Reading its topic words told a less convincing story than the metric did.
-
-`Python` `Gensim` `NLP` `topic modelling` · [code](https://github.com/Tola-adelase/topic-modelling)
+## Selected projects
 
 ### [Football Match Lab](https://tola-adelase.github.io/football-match-lab.html)
 
@@ -42,9 +26,27 @@ The projects here are personal and academic, on public data. They share one habi
 
 `Python` `JavaScript` `interactive visualisation` · [code](https://github.com/Tola-adelase/Tola-adelase.github.io)
 
+### [Should the new landing page go live?](https://tola-adelase.github.io/ab-testing-case-study.html)
+
+**Keep the existing page for now.** Across 290,584 analysed users, the new page converted at 11.88% against 12.04% for the old page. The test did not demonstrate an uplift. The case study explains the uncertainty and how excluding mismatched assignments could affect the comparison.
+
+`Python` `hypothesis testing` `logistic regression` · [code](https://github.com/Tola-adelase/Analyze_ab_test_results-showcase-udacityproject)
+
+### [What explains a player's FIFA valuation?](https://tola-adelase.github.io/football-case-study.html)
+
+**A strong association deserves a closer look.** In 8,480 player records, release clause correlated with FIFA value at r = 0.97. My MSc project compared four regression approaches. The case study also examines overlapping evaluation sets and what stronger validation would require.
+
+`Python` `web scraping` `regression` `model evaluation` · [code](https://github.com/Tola-adelase/predicting-market-value-of-football-players-using-machine-learning-algorithm)
+
+### [Finding themes in article titles](https://tola-adelase.github.io/topic-modelling-case-study.html)
+
+**Look beyond the score.** Across 8,000 Medium article titles, HDP had the highest saved coherence score. Reviewing its keywords showed why interpretability, stability and human evaluation also matter when choosing a topic model.
+
+`Python` `Gensim` `NLP` `topic modelling` · [code](https://github.com/Tola-adelase/topic-modelling)
+
 ## Toolkit
 
-| | |
+| Area | Tools and methods |
 | --- | --- |
 | **Reporting** | Power BI, DAX, Power Query, Excel |
 | **Data** | SQL, Snowflake, Python, pandas |
@@ -54,6 +56,12 @@ The projects here are personal and academic, on public data. They share one habi
 - **Education** — MSc Data Science and Computational Intelligence, Coventry University.
 - **Learning** — Multiverse Data Fellowship Level 4, building on my postgraduate study and professional experience.
 
-## Elsewhere
+## Beyond the numbers
 
-I write [Soft Musing](https://axerhitta.substack.com/), essays on growth and the quiet parts of life. Otherwise: Liverpool, film, anime, and finding somewhere good to eat.
+I write [Soft Musing by Tola](https://axerhitta.substack.com/) — reflections on life, growth and becoming. Away from data, there’s Liverpool, film, anime, music and finding somewhere good to eat.
+
+---
+
+Have a data question, a collaboration in mind, or a project to talk about?
+
+[**Say hello ↗**](mailto:tola.adelase@gmail.com) · [Explore my portfolio ↗](https://tola-adelase.github.io/)

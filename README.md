@@ -1,89 +1,59 @@
 <div align="center">
 
-# Hi, I’m Tola.
+# Tola Adelase
 
 ### Data Analyst & Scientist · Manchester, UK
 
 I explore data, build useful tools, and follow the questions that interest me.
 
-[**Explore my portfolio ↗**](https://tola-adelase.github.io/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/adetola-adelase/) &nbsp; · &nbsp; [Soft Musing](https://axerhitta.substack.com/) &nbsp; · &nbsp; [Email](mailto:tola.adelase@gmail.com)
+[Portfolio](https://tola-adelase.github.io/) · [LinkedIn](https://www.linkedin.com/in/adetola-adelase/) · [Soft Musing](https://axerhitta.substack.com/) · [Email](mailto:tola.adelase@gmail.com)
 
 </div>
 
 ---
 
-## A little about me
+I work in commercial analytics at Sage, building reporting in SQL, Power BI and DAX. Most of that job is deciding what a measure means before anyone sees a visual.
 
-I like the part where a messy question starts to make sense.
+The projects here are personal and academic, on public data. They share one habit: when a result looks good, I look for the reason it might be wrong.
 
-I work in commercial analytics at Sage, using SQL, Power BI and DAX to prepare data, build reporting and communicate findings. I care about understanding the question, agreeing what a measure means and checking the numbers behind the visual.
+## Projects
 
-My personal and academic projects explore football analytics, statistical testing and machine learning. I enjoy comparing approaches, questioning assumptions and explaining what the evidence can support.
+### [Should the new landing page go live?](https://tola-adelase.github.io/ab-testing-case-study.html)
+
+**No.** Across 290,584 users the new page converted at 11.88% against 12.04% for the old one, with a one-sided p-value of 0.905 for an uplift. I also flag what the test cannot show: dropping 3,893 mismatched assignment records could bias the comparison.
+
+`Python` `hypothesis testing` `logistic regression` · [code](https://github.com/Tola-adelase/Analyze_ab_test_results-showcase-udacityproject)
+
+### [What explains a player's FIFA valuation?](https://tola-adelase.github.io/football-case-study.html)
+
+**Mostly other money.** In 8,480 scraped player records, release clause correlates with value at r = 0.97, well ahead of overall rating at 0.64. My MSc notebook reported high R² scores; reviewing it later, I found overlapping test and validation sets, so the case study explains why I no longer quote them.
+
+`Python` `web scraping` `regression` `model evaluation` · [code](https://github.com/Tola-adelase/predicting-market-value-of-football-players-using-machine-learning-algorithm)
+
+### [Finding themes in article titles](https://tola-adelase.github.io/topic-modelling-case-study.html)
+
+**The best score was not the best model.** On 8,000 Medium titles, HDP scored 0.74 on coherence against 0.51 for LDA and 0.42 for LSA. Reading its topic words told a less convincing story than the metric did.
+
+`Python` `Gensim` `NLP` `topic modelling` · [code](https://github.com/Tola-adelase/topic-modelling)
+
+### [Football Match Lab](https://tola-adelase.github.io/football-match-lab.html)
+
+**Try it in the browser.** Pick any two players from the 2022 World Cup final and semi-finals and compare their passes, shots, xG and pressures, as totals or per 90. Built on StatsBomb open data, with per-90 rates hidden below 30 minutes played so small samples can't mislead.
+
+`Python` `JavaScript` `interactive visualisation` · [code](https://github.com/Tola-adelase/Tola-adelase.github.io)
+
+## Toolkit
+
+| | |
+| --- | --- |
+| **Reporting** | Power BI, DAX, Power Query, Excel |
+| **Data** | SQL, Snowflake, Python, pandas |
+| **Modelling** | scikit-learn, regression, statistical testing, NLP |
+| **Build** | Git, Jupyter, HTML, CSS, JavaScript |
 
 - **Education** — MSc Data Science and Computational Intelligence, Coventry University.
 - **Learning** — Multiverse Data Fellowship Level 4, building on my postgraduate study and professional experience.
-- **Interests** — Football, films, anime, music, art, good food and the occasional essay.
 
-Professional reports, data, models and internal business details remain private. The projects below use personal, academic or public data.
+## Elsewhere
 
-## Selected work
-
-### ⚽ Football Match Lab
-
-An interactive exploration of three World Cup knockout matches. Compare player contributions, switch between totals and per-90 rates, and investigate shot locations.
-
-**Focus** — Public event data · Football analytics · Interactive visualisation  
-**Scope** — Descriptive analysis of a small match sample.
-
-[**Try the Match Lab ↗**](https://tola-adelase.github.io/football-match-lab.html) · [Source code](https://github.com/Tola-adelase/Tola-adelase.github.io)
-
-### 📊 What explains a player’s FIFA valuation?
-
-My MSc dissertation explored 8,480 player records using four regression approaches. Release clause closely tracked FIFA value, while evaluation issues highlighted the need to scrutinise the saved model scores.
-
-**Focus** — Python · Data preparation · Regression · Model evaluation
-
-[**Read the case study ↗**](https://tola-adelase.github.io/football-case-study.html) · [Source code](https://github.com/Tola-adelase/predicting-market-value-of-football-players-using-machine-learning-algorithm)
-
-### 🧪 Should the new landing page go live?
-
-An A/B testing project analysing 290,584 users. The analysis found no demonstrated conversion uplift from the new page and supports retaining the existing page, with uncertainty and assignment checks explained in the case study.
-
-**Focus** — Statistical testing · Experimentation · Decision-making
-
-[**Read the case study ↗**](https://tola-adelase.github.io/ab-testing-case-study.html) · [Source code](https://github.com/Tola-adelase/Analyze_ab_test_results-showcase-udacityproject)
-
-### 💬 Finding themes in article titles
-
-A comparison of LDA, LSA and HDP across 8,000 article titles. HDP had the highest saved coherence score. Inspecting its keywords showed the importance of assessing interpretability alongside the metric.
-
-**Focus** — NLP · Topic modelling · Coherence · Keyword inspection
-
-[**Read the case study ↗**](https://tola-adelase.github.io/topic-modelling-case-study.html) · [Source code](https://github.com/Tola-adelase/topic-modelling)
-
-## My analytical toolkit
-
-| Area | Tools and methods |
-| --- | --- |
-| Reporting & business intelligence | Power BI, Power Query, DAX, Excel |
-| Data preparation & modelling | SQL, Snowflake, Python, pandas |
-| Applied data science | NumPy, scikit-learn, regression, statistical testing, NLP |
-| Development & exploration | Jupyter, Git, GitHub, HTML, CSS, JavaScript |
-
-## Beyond the numbers
-
-I write **Soft Musing by Tola** — writing my way through the quiet moments, reflections on life, growth, and becoming.
-
-Away from the data, you’ll usually find me watching Liverpool, getting into a film or anime, listening to music, or finding somewhere good to eat.
-
-[Read Soft Musing ↗](https://axerhitta.substack.com/) · [Find me on YouTube Music ↗](https://music.youtube.com/@axe_rhitta)
-
----
-
-<div align="center">
-
-Have a data question, a collaboration in mind, or a project to talk about?
-
-[**Say hello ↗**](mailto:tola.adelase@gmail.com)
-
-</div>
+I write [Soft Musing](https://axerhitta.substack.com/), essays on growth and the quiet parts of life. Otherwise: Liverpool, film, anime, and finding somewhere good to eat.

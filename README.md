@@ -27,6 +27,12 @@ My public projects below cover football analytics, experimentation and machine l
 
 ## Selected projects
 
+### [Subscription ARR attrition: dbt + DuckDB](https://github.com/Tola-adelase/subscription-attrition-dbt)
+
+**A public rebuild of how I model revenue loss, on synthetic data.** Raw billing events go through staging (latest version per event), into one cancellations-and-contractions fact table, then into a monthly mart with MoM, YoY, financial-year-to-date and a Contained / Stabilising / Escalating / Mixed status signal. 30 dbt tests include a reconciliation check, and the README has the Power BI model and DAX measures.
+
+`dbt` `DuckDB` `SQL` `data modelling` `Power BI` · [code](https://github.com/Tola-adelase/subscription-attrition-dbt)
+
 ### [Football Match Lab](https://tola-adelase.github.io/football-match-lab.html)
 
 **Try it in the browser.** Pick any two players from the 2022 World Cup final and semi-finals and compare their passes, shots, xG and pressures, as totals or per 90. Built on StatsBomb open data, with per-90 rates hidden below 30 minutes played so small samples can't mislead.

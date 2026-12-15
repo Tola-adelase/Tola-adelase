@@ -2,9 +2,9 @@
 
 # Tola Adelase
 
-### Data Analyst & Scientist · Manchester, UK
+### Data Analyst & Data Scientist · Power BI · Snowflake SQL · DAX · Python
 
-I explore data, build useful tools, and follow the questions that interest me.
+Four years of subscription and recurring-revenue analytics at Sage. Open to BI and analytics engineering roles in Manchester (hybrid) or remote.
 
 [Portfolio](https://tola-adelase.github.io/) · [LinkedIn](https://www.linkedin.com/in/adetola-adelase/) · [Soft Musing](https://axerhitta.substack.com/) · [Email](mailto:tola.adelase@gmail.com)
 
@@ -12,11 +12,18 @@ I explore data, build useful tools, and follow the questions that interest me.
 
 ---
 
-I work in commercial analytics at Sage, using SQL, Power BI and DAX to prepare data, develop reporting and communicate findings. I care about defining measures clearly and checking the numbers behind the visual.
+I own subscription and recurring-revenue reporting at Sage, working from Snowflake SQL and Power Query through to DAX and Power BI, with Python when a problem needs modelling. I care about defining measures clearly and checking the numbers behind the visual.
 
-My personal and academic projects explore football analytics, experimentation and machine learning. I compare approaches, question assumptions and explain the limitations alongside the findings.
+**Selected results from my professional work** (anonymised; data and code stay private):
 
-Professional reports, data, models and internal business details remain private.
+| Project | Result |
+| --- | --- |
+| Governed upsell reporting | Replaced local trackers; an estimated 6–10 hours of reconciliation saved per reporting cycle |
+| Revenue attrition dashboard | An estimated 150+ hours saved a year; showed losses were concentrated in a few products |
+| CRM duplicate detection | Weighted fuzzy-matching model in Python; thousands of duplicate accounts flagged for exclusion from reporting |
+| Opportunity win-probability model | Logistic regression with 0.88 ROC-AUC on held-out data |
+
+My public projects below cover football analytics, experimentation and machine learning.
 
 ## Selected projects
 
@@ -49,7 +56,7 @@ Professional reports, data, models and internal business details remain private.
 | Area | Tools and methods |
 | --- | --- |
 | **Reporting** | Power BI, DAX, Power Query, Excel |
-| **Data** | SQL, Snowflake, Python, pandas |
+| **Data** | Snowflake SQL, dbt, Python, pandas, Microsoft Fabric |
 | **Modelling** | scikit-learn, regression, statistical testing, NLP |
 | **Build** | Git, Jupyter, HTML, CSS, JavaScript |
 
@@ -58,10 +65,10 @@ Professional reports, data, models and internal business details remain private.
 
 ## Beyond the numbers
 
-I write [Soft Musing by Tola](https://axerhitta.substack.com/) — reflections on life, growth and becoming. Away from data, there’s Liverpool, film, anime, music and finding somewhere good to eat.
+I write [Soft Musing by Tola](https://axerhitta.substack.com/) — reflections on life, growth and becoming. Away from data, there’s football, film, anime, music and finding somewhere good to eat.
 
 ---
 
-Have a data question, a collaboration in mind, or a project to talk about?
+Hiring for a BI or analytics role, or have a data question?
 
 [**Say hello ↗**](mailto:tola.adelase@gmail.com) · [Explore my portfolio ↗](https://tola-adelase.github.io/)
